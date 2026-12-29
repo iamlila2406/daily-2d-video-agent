@@ -1,0 +1,11 @@
+.env
+.env.*
+output/
+__pycache__/
+*.py[cod]
+*$py.class
+*.mp4
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
